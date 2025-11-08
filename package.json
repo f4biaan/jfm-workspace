@@ -11,7 +11,7 @@
     "jfm-side-menu:build": "ng build jfm-side-menu",
     "jfm-side-menu:lint": "ng lint jfm-side-menu",
     "jfm-side-menu:test": "ng test jfm-side-menu --no-watch --no-progress --browsers=ChromeHeadless",
-    "jfm-side-menu:publish": "npm run jfm-side-menu:test && npm run jfm-side-menu:build && npm publish dist/jfm-side-menu"
+    "jfm-side-menu:publish": "npm run jfm-side-menu:test && npm run jfm-side-menu:build && npm publish dist/jfm-side-menu/"
   },
   "private": true,
   "dependencies": {
