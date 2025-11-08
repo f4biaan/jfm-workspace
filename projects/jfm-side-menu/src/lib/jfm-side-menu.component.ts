@@ -17,6 +17,8 @@ export enum TitleColor {
 })
 export class JfmSideMenuComponent {
   isAuthenticated = input(false);
+  title = input('JFM');
+  subTitle = input('Corp');
   titleColor = input<TitleColor>(TitleColor.purple);
 
   onSignOut = output();
