@@ -1,7 +1,7 @@
-import { Component } from '@angular/core';
+import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 
-import { JfmSideMenuComponent } from 'jfm-side-menu';
+import { JfmSideMenuComponent, TitleColor } from 'jfm-side-menu';
 
 @Component({
   selector: 'app-root',
@@ -12,4 +12,7 @@ import { JfmSideMenuComponent } from 'jfm-side-menu';
 })
 export class AppComponent {
   title = 'jfm-testbed-app';
+
+  TitleColor = TitleColor;
+  isAuthenticated = signal(false);
 }

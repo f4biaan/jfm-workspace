@@ -1,5 +1,9 @@
-<!-- <h1>Hola mundo!</h1> -->
-<h1 class="text-3xl font-bold underline">
-  Hello world!
-</h1>
-<!-- <lib-jfm-side-menu /> -->
+<h1 class="text-3xl font-bold underline">Hello world!</h1>
+<p>Hola mundo!</p>
+
+<lib-jfm-side-menu
+  [isAuthenticated]="isAuthenticated()"
+  (onSignIn)="isAuthenticated.set(true)"
+  (onSignOut)="isAuthenticated.set(false)"
+  [titleColor]="TitleColor.green"
+/>
